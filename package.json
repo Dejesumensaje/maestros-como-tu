@@ -42,17 +42,5 @@
     "webpack": "5.113.0",
     "sharp": "0.35.6",
     "path-to-regexp": "0.1.13"
-  },
-  "resolutions": {
-    "lodash": "4.18.1",
-    "tmp": "0.2.7",
-    "serialize-javascript": "7.1.5",
-    "immutable": "3.8.4",
-    "uuid": "11.1.1",
-    "cookie": "0.7.2",
-    "webpack-dev-middleware": "7.4.6",
-    "webpack": "5.113.0",
-    "sharp": "0.35.6",
-    "path-to-regexp": "0.1.13"
   }
 }
